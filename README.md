@@ -4,17 +4,39 @@ A dark anime fantasy action RPG for 1 to 4 players. Early test version of Chapte
 
 This page holds only the download. The game is not open source: all rights reserved.
 
-## Download
+## Download and play (new players)
 
-1. Open the [latest release](https://github.com/VVadid/oren-bloodheart/releases/latest) and download all three files into the same folder: `Oren_BloodHeart.zip.001`, `Oren_BloodHeart.zip.002` and `JOIN_PARTS.bat`.
-2. Start `JOIN_PARTS.bat`. It makes `Oren_BloodHeart.zip`. (You can do the same by hand: `copy /b Oren_BloodHeart.zip.001+Oren_BloodHeart.zip.002 Oren_BloodHeart.zip`)
-3. Unpack `Oren_BloodHeart.zip`, open the `Windows` folder and start `Maskbreaker.exe`.
+You need Windows, about 12 GB of free space, and Steam for co-op.
 
-You need about 12 GB of free space while unpacking.
+1. Open the [latest release](https://github.com/VVadid/oren-bloodheart/releases/latest).
+2. Download these three files into **one folder**: `Oren_BloodHeart.zip.001`, `Oren_BloodHeart.zip.002` and `JOIN_PARTS.bat`.
+3. Double-click `JOIN_PARTS.bat`. After about a minute you have `Oren_BloodHeart.zip`.
+4. Right-click `Oren_BloodHeart.zip` and choose **Extract All**.
+5. Open the `Windows` folder and start `Maskbreaker.exe`.
 
-## Co-op
+Windows may say that it does not know the program, because the game is not signed yet.
 
-Both players need Steam running. The host presses Co-op and invites friends. Friends wait in the main menu and accept.
+## Update (you already have version 0.1)
+
+1. Close the game.
+2. Download only `Oren_Fix_0.1.1.zip` from the [latest release](https://github.com/VVadid/oren-bloodheart/releases/latest).
+3. Extract it **next to** the game's `Windows` folder.
+4. Double-click `INSTALL_FIX.bat`. If it asks for the game, drag the `Windows` folder into its window and press Enter.
+
+Everybody in the party needs the same version.
+
+## Co-op with friends
+
+1. Everybody starts Steam first, then the game.
+2. The host chooses **Co-op** in the main menu, then **New game**, then **Invite friends**.
+3. Friends stay in the main menu and accept the Steam invite.
+4. Everybody presses **Ready**. The host presses **Start**.
+
+## What is new in 0.1.1
+
+- Guests: keys for parkour, talking and fighting work after a slow join too.
+- Guests: people in the villages no longer disappear because of the host's story.
+- Enemies before the Ceremony are much easier, and fewer come after the village burns.
 
 ## Credits
 
