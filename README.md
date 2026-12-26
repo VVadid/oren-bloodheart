@@ -9,17 +9,18 @@ This page holds only the download. The game is not open source: all rights reser
 You need Windows, about 12 GB of free space, and Steam for co-op.
 
 1. Open the [latest release](https://github.com/VVadid/oren-bloodheart/releases/latest).
-2. Download these three files into **one folder**: `Oren_BloodHeart.zip.001`, `Oren_BloodHeart.zip.002` and `JOIN_PARTS.bat`.
+2. Download these four files into **one folder**: `Oren_BloodHeart.zip.001`, `Oren_BloodHeart.zip.002`, `JOIN_PARTS.bat` and `Oren_Fix_0.1.3.zip`.
 3. Double-click `JOIN_PARTS.bat`. After about a minute you have `Oren_BloodHeart.zip`.
 4. Right-click `Oren_BloodHeart.zip` and choose **Extract All**.
-5. Open the `Windows` folder and start `Maskbreaker.exe`.
+5. Extract `Oren_Fix_0.1.3.zip` **next to** the `Windows` folder and double-click `INSTALL_FIX.bat`.
+6. Open the `Windows` folder and start `Maskbreaker.exe`.
 
 Windows may say that it does not know the program, because the game is not signed yet.
 
-## Update (you already have version 0.1)
+## Update (you already have the game)
 
 1. Close the game.
-2. Download only `Oren_Fix_0.1.1.zip` from the [latest release](https://github.com/VVadid/oren-bloodheart/releases/latest).
+2. Download only `Oren_Fix_0.1.3.zip` from the [latest release](https://github.com/VVadid/oren-bloodheart/releases/latest).
 3. Extract it **next to** the game's `Windows` folder.
 4. Double-click `INSTALL_FIX.bat`. If it asks for the game, drag the `Windows` folder into its window and press Enter.
 
@@ -31,6 +32,13 @@ Everybody in the party needs the same version.
 2. The host chooses **Co-op** in the main menu, then **New game**, then **Invite friends**.
 3. Friends stay in the main menu and accept the Steam invite.
 4. Everybody presses **Ready**. The host presses **Start**.
+
+## What is new in 0.1.3
+
+- Guests: parkour works, and people in the villages no longer vanish or flicker.
+- Quests: the story continues after the Hound when you inspect the crates, and the person a quest waits for answers before a seat or crate next to them.
+- Guests get quests that started before they joined, and the pause menu works in co-op.
+- The training guard covers himself, so the kick can be learned.
 
 ## What is new in 0.1.1
 
