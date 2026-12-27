@@ -4,27 +4,19 @@ A dark anime fantasy action RPG for 1 to 4 players. Early test version of Chapte
 
 This page holds only the download. The game is not open source: all rights reserved.
 
-## Download and play (new players)
+## Download and play
 
-You need Windows, about 12 GB of free space, and Steam for co-op.
+You need Windows, about 15 GB of free space, and Steam for co-op. This is a full new version: **players of an older version download it too**, into a new folder.
 
 1. Open the [latest release](https://github.com/VVadid/oren-bloodheart/releases/latest).
-2. Download these four files into **one folder**: `Oren_BloodHeart.zip.001`, `Oren_BloodHeart.zip.002`, `JOIN_PARTS.bat` and `Oren_Fix_0.1.3.zip`.
+2. Download these four files into **one folder**: `Oren_BloodHeart.zip.001`, `Oren_BloodHeart.zip.002`, `Oren_BloodHeart.zip.003` and `JOIN_PARTS.bat`.
 3. Double-click `JOIN_PARTS.bat`. After about a minute you have `Oren_BloodHeart.zip`.
 4. Right-click `Oren_BloodHeart.zip` and choose **Extract All**.
-5. Extract `Oren_Fix_0.1.3.zip` **next to** the `Windows` folder and double-click `INSTALL_FIX.bat`.
-6. Open the `Windows` folder and start `Maskbreaker.exe`.
+5. Open the `Windows` folder and start `Maskbreaker.exe`.
 
 Windows may say that it does not know the program, because the game is not signed yet.
 
-## Update (you already have the game)
-
-1. Close the game.
-2. Download only `Oren_Fix_0.1.3.zip` from the [latest release](https://github.com/VVadid/oren-bloodheart/releases/latest).
-3. Extract it **next to** the game's `Windows` folder.
-4. Double-click `INSTALL_FIX.bat`. If it asks for the game, drag the `Windows` folder into its window and press Enter.
-
-Everybody in the party needs the same version.
+Everybody in the party needs the same version. The old fix file is not needed any more.
 
 ## Co-op with friends
 
@@ -32,6 +24,18 @@ Everybody in the party needs the same version.
 2. The host chooses **Co-op** in the main menu, then **New game**, then **Invite friends**.
 3. Friends stay in the main menu and accept the Steam invite.
 4. Everybody presses **Ready**. The host presses **Start**.
+
+## What is new in 0.2
+
+- New start: New game, then your own hero, then the intro film, then the story. In co-op everybody watches together, and skipping needs everybody to hold the key.
+- Your own hero: man or woman, faces, hair, beards, new clothes and armor sets, and dyes.
+- New people: villagers, Wadid, Odin, the Bloodline and their followers.
+- Enemies can steal your Mask. Beat them to get it back.
+- Trade places with more things, and mix two Masks for six combos.
+- The Bloodline's eyes awaken in fights.
+- The whole world is painted in ink and colour, with animals, chimney smoke, washing lines and ivy in the villages.
+- Something is in the sky. It comes every 20 minutes and stays for one minute.
+- Fixed: the story starts after New game, and the hero screen reacts to every key and click. The picture is sharper.
 
 ## What is new in 0.1.3
 
