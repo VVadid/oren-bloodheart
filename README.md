@@ -6,17 +6,21 @@ This page holds only the download. The game is not open source: all rights reser
 
 ## Download and play
 
-You need Windows, about 15 GB of free space, and Steam for co-op. This is a full new version: **players of an older version download it too**, into a new folder.
+You need Windows, about 15 GB of free space, and Steam for co-op.
 
-1. Open the [latest release](https://github.com/VVadid/oren-bloodheart/releases/latest).
+**You have version 0.2 already:** download [Updater.exe](https://github.com/VVadid/oren-bloodheart/releases/latest/download/Updater.exe), put it next to `Maskbreaker.exe` in the `Windows` folder and start it. It fetches only what changed, then starts the game. The game file is called `OrenBloodHeart.exe` from now on. Your saves stay.
+
+**You are new:**
+
+1. Open [version 0.2](https://github.com/VVadid/oren-bloodheart/releases/tag/v0.2), the full game.
 2. Download these four files into **one folder**: `Oren_BloodHeart.zip.001`, `Oren_BloodHeart.zip.002`, `Oren_BloodHeart.zip.003` and `JOIN_PARTS.bat`.
 3. Double-click `JOIN_PARTS.bat`. After about a minute you have `Oren_BloodHeart.zip`.
 4. Right-click `Oren_BloodHeart.zip` and choose **Extract All**.
-5. Open the `Windows` folder and start `Maskbreaker.exe`.
+5. Put [Updater.exe](https://github.com/VVadid/oren-bloodheart/releases/latest/download/Updater.exe) next to `Maskbreaker.exe` in the `Windows` folder and start it. From now on, always start the game with it.
 
 Windows may say that it does not know the program, because the game is not signed yet.
 
-Everybody in the party needs the same version. The old fix file is not needed any more.
+Everybody in the party needs the same version.
 
 ## Co-op with friends
 
@@ -24,6 +28,22 @@ Everybody in the party needs the same version. The old fix file is not needed an
 2. The host chooses **Co-op** in the main menu, then **New game**, then **Invite friends**.
 3. Friends stay in the main menu and accept the Steam invite.
 4. Everybody presses **Ready**. The host presses **Start**.
+
+## What is new in 0.3
+
+- Your hero: six new heads, 16 new hairstyles, anime and plain, and a buzz cut. Sideburns and hair under the hair. Face shapes work, and the eye colour only colours the iris.
+- The escape from the burning village: people run with you, some need your help, and they no longer push you. Parkour works on the way out.
+- The Mask move, Masks that fit every face, and the weapon in the hand and on the back.
+- The Bloodline's eyes: ordinary at first, then they shut and snap open.
+- A new Forest Golem, new horses and new paper menus.
+- Everybody at the Mask Ceremony is young.
+- The Bloodline and the rebels speak like everybody else again, without the dark voices.
+- Cinder's story has a real end, and the cutscenes are rebuilt: the burning village, the Mask Ceremony, both scenes with Cinder.
+- Fewer signs on the screen. Press O (controller: hold D-pad down) and a spark shows you the way.
+- Shorter talks, and you can simply walk away from one.
+- Controller: Start = pause, View = map (hold = bag), D-pad up = Mask on and off.
+- New flames and real recordings for the fire and the crowd.
+- Fixed: the story continues after Ansa. Cinder can be seen. Traders stand behind their stalls.
 
 ## What is new in 0.2
 
