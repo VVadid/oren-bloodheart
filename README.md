@@ -8,6 +8,8 @@ This page holds only the download. The game is not open source: all rights reser
 
 You need Windows, about 15 GB of free space, and Steam for co-op.
 
+**You have version 0.3:** close the game and start `Updater.exe`. If it is not in your `Windows` folder yet, do the same as for 0.2.
+
 **You have version 0.2 already:** download [Updater.exe](https://github.com/VVadid/oren-bloodheart/releases/latest/download/Updater.exe), put it next to `Maskbreaker.exe` in the `Windows` folder and start it. It fetches only what changed, then starts the game. The game file is called `OrenBloodHeart.exe` from now on. Your saves stay.
 
 **You are new:**
@@ -28,6 +30,11 @@ Everybody in the party needs the same version.
 2. The host chooses **Co-op** in the main menu, then **New game**, then **Invite friends**.
 3. Friends stay in the main menu and accept the Steam invite.
 4. Everybody presses **Ready**. The host presses **Start**.
+
+## What is new in 0.3.1
+
+- Fixed: the game could crash at any time, for example in the fight with Cinder.
+- Fixed: a dodge on flat ground could count as a deep fall.
 
 ## What is new in 0.3
 
