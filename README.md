@@ -8,7 +8,7 @@ This page holds only the download. The game is not open source: all rights reser
 
 You need Windows, about 15 GB of free space, and Steam for co-op.
 
-**You have version 0.3:** close the game and start `Updater.exe`. If it is not in your `Windows` folder yet, do the same as for 0.2.
+**You have version 0.3 or 0.3.1:** close the game and start `Updater.exe`. If it is not in your `Windows` folder yet, do the same as for 0.2.
 
 **You have version 0.2 already:** download [Updater.exe](https://github.com/VVadid/oren-bloodheart/releases/latest/download/Updater.exe), put it next to `Maskbreaker.exe` in the `Windows` folder and start it. It fetches only what changed, then starts the game. The game file is called `OrenBloodHeart.exe` from now on. Your saves stay.
 
@@ -30,6 +30,22 @@ Everybody in the party needs the same version.
 2. The host chooses **Co-op** in the main menu, then **New game**, then **Invite friends**.
 3. Friends stay in the main menu and accept the Steam invite.
 4. Everybody presses **Ready**. The host presses **Start**.
+
+## What is new in 0.4
+
+Everybody starts a new game in 0.4.
+
+- **Fight with your Mask.** No more swords and bows. Ten Masks, each with its own combos, held blow, five abilities and an ultimate: Ember, Frost, Volt, Thorn, Iron, Tide, Gravity, Shadow, Aetheris, Chrono.
+- **Quick step and parry.** One enemy attacks each player at a time.
+- **A new start:** you play from the first second, up on a roof. After the Ceremony Wadid teaches you your Mask.
+- **Cinder** has two health bars and a new look. If everybody goes down, he takes your Mask.
+- **Loot, four kinds of chests, charms and Mask carvers** who make your abilities stronger.
+- **Drink, stone, smoke and throwing knife:** X, 1, 2, 3.
+- **New clothes and armor** with their own looks and dyes, and 12 better hairstyles.
+- **Together:** duels, gestures (hold G), cooking, fishing and a horse race.
+- **Horses:** get on from both sides, even while they run.
+- **The quest marker is back** and always shows how far it is. O still sends a spark that shows the way.
+- Three levels of difficulty: Settings, Gameplay.
 
 ## What is new in 0.3.1
 
